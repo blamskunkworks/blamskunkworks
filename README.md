@@ -1,16 +1,31 @@
-## Hi there 👋
+# Brian Lamoureux
 
-<!--
-**blamskunkworks/blamskunkworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building identity governance, IAM automation, and audit-ready access review tools.
 
-Here are some ideas to get you started:
+I use this space for public-safe identity projects, portfolio labs, automation examples, and access governance workflow design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+
+- Identity governance and access reviews
+- IAM automation and modernization
+- Microsoft Entra ID / Active Directory
+- Audit readiness and evidence design
+- Reviewer/admin workflow separation
+- Secure technical portfolio projects
+
+## Current Projects
+
+### BlamCore Access Review Auditor
+Sample-first access review workspace for identity governance, reviewer workflows, campaign setup, and audit evidence.
+
+### Blamoureux.com
+Personal portfolio for identity, automation, modernization, and technical project work.
+
+## Current Build Direction
+
+I am building projects that show how identity programs can become clearer, more measurable, and easier to operate.
+
+## Links
+
+- Portfolio: https://blamoureux.com
+- LinkedIn: https://www.linkedin.com/in/bjlamoureux
