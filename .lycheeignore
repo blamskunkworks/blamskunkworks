@@ -1,0 +1,2 @@
+# LinkedIn blocks automated link checkers even when the public profile is available.
+^https://www\.linkedin\.com/
